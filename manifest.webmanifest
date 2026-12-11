@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "KÜNYE · İnsan Kaynakları",
+  "short_name": "KÜNYE",
+  "description": "KÜNYE insan kaynakları platformu tanıtım demosu (örnek veri)",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f8",
+  "theme_color": "#f3f5f8",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "uygulama/simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "uygulama/simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "uygulama/simge-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "uygulama/simge-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
