@@ -1,0 +1,168 @@
+{
+  "surum": "2026-12-27-17v48m",
+  "uretim": "2026-12-27T18:10:16.540Z",
+  "personel": 10865,
+  "parcalar": [
+    {
+      "anahtar": "personel-0",
+      "dosya": "personel-0.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 685946
+    },
+    {
+      "anahtar": "detay-0",
+      "dosya": "detay-0.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 5944153
+    },
+    {
+      "anahtar": "personel-1",
+      "dosya": "personel-1.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 703086
+    },
+    {
+      "anahtar": "detay-1",
+      "dosya": "detay-1.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6100179
+    },
+    {
+      "anahtar": "personel-2",
+      "dosya": "personel-2.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 702872
+    },
+    {
+      "anahtar": "detay-2",
+      "dosya": "detay-2.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6100576
+    },
+    {
+      "anahtar": "personel-3",
+      "dosya": "personel-3.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 686611
+    },
+    {
+      "anahtar": "detay-3",
+      "dosya": "detay-3.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6123017
+    },
+    {
+      "anahtar": "personel-4",
+      "dosya": "personel-4.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 709789
+    },
+    {
+      "anahtar": "detay-4",
+      "dosya": "detay-4.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 5991545
+    },
+    {
+      "anahtar": "personel-5",
+      "dosya": "personel-5.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 704111
+    },
+    {
+      "anahtar": "detay-5",
+      "dosya": "detay-5.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 5993446
+    },
+    {
+      "anahtar": "personel-6",
+      "dosya": "personel-6.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 708851
+    },
+    {
+      "anahtar": "detay-6",
+      "dosya": "detay-6.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6026858
+    },
+    {
+      "anahtar": "personel-7",
+      "dosya": "personel-7.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 696647
+    },
+    {
+      "anahtar": "detay-7",
+      "dosya": "detay-7.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6077569
+    },
+    {
+      "anahtar": "personel-8",
+      "dosya": "personel-8.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 696382
+    },
+    {
+      "anahtar": "detay-8",
+      "dosya": "detay-8.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6143812
+    },
+    {
+      "anahtar": "personel-9",
+      "dosya": "personel-9.json",
+      "tur": "personel",
+      "kayit": 1000,
+      "bayt": 701327
+    },
+    {
+      "anahtar": "detay-9",
+      "dosya": "detay-9.json",
+      "tur": "detay",
+      "kayit": 1000,
+      "bayt": 6186240
+    },
+    {
+      "anahtar": "personel-10",
+      "dosya": "personel-10.json",
+      "tur": "personel",
+      "kayit": 865,
+      "bayt": 606405
+    },
+    {
+      "anahtar": "detay-10",
+      "dosya": "detay-10.json",
+      "tur": "detay",
+      "kayit": 865,
+      "bayt": 5385894
+    },
+    {
+      "anahtar": "tablo-olaylar",
+      "dosya": "tablo-olaylar.json",
+      "tur": "tablo",
+      "kayit": 0,
+      "bayt": 2
+    }
+  ]
+}
